@@ -1,0 +1,48 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    gap: 20px;
+    flex-wrap: wrap;
+    min-height: 350px;
+}
+
+        .card {
+            width: 180px;
+            padding: 20px;
+            text-align: center;
+            background-color: white;
+            border: 1px solid #eee;
+            box-shadow: 0 2px 5px #ddd;
+            border-radius: 5px;
+        }
+
+        .circle {
+            width: 50px;
+            height: 50px;
+            background-color: #0875d1;
+            color: white;
+            border-radius: 50%;
+            margin: auto;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-weight: bold;
+        }
+
+        h3 {
+            font-size: 15px;
+        }
+
+        p {
+            font-size: 12px;
+            color: gray;
+            margin: 5px;
+        }
