@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechStore - Electronics</title>
+    <style>
+        /* Reset & Base Styles */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background-color: #f4f6f9;
+            color: #333;
+        }
+
+        /* Header */
+        header {
+            background-color: #1a1a2e;
+            color: white;
+            padding: 15px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        header h1 { font-size: 1.5rem; }
+
+        /* Product Grid Container */
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 0 20px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        /* Product Card */
+        .card {
+            background: white;
+            border-radius: 10px;
+            padding: 20px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+        }
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 8px;
+            margin-bottom: 15px;
+        }
+        .title {
+            font-size: 1.25rem;
+            font-weight: bold;
+            margin-bottom: 8px;
+        }
+        .specs {
+            font-size: 0.9rem;
+            color: #666;
+            margin-bottom: 15px;
+        }
+        .price {
+            font-size: 1.4rem;
+            color: #007bff;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        /* Action Button */
+        .btn {
+            background-color: #007bff;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            width: 100%;
+            border-radius: 5px;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+        .btn:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>TechStore</h1>
+        <span>Cart (0)</span>
+    </header>
+
+    <div class="container">
+        <!-- Laptop Product -->
+        <div class="card">
+            <img src="https://unsplash.com" alt="ProBook Laptop">
+            <div class="title">ProBook X15 Laptop</div>
+            <div class="specs">15.6" FHD | 16GB RAM | 512GB SSD | Core i7</div>
+            <div class="price">₹64,999</div>
+            <button class="btn">Add to Cart</button>
+        </div>
+
+        <!-- Mobile Product -->
+        <div class="card">
+            <img src="https://unsplash.com" alt="Nova 5G Smartphone">
+            <div class="title">Nova 5G Smartphone</div>
+            <div class="specs">6.5" AMOLED | 8GB RAM | 128GB | 50MP Camera</div>
+            <div class="price">₹24,999</div>
+            <button class="btn">Add to Cart</button>
+        </div>
+    </div>
+
+</body>
+</html>
